@@ -8,7 +8,7 @@ L'utilisateur peut cliquer sur le bouton "Login" et se retrouver sur la page de 
 
 ![image](https://user-images.githubusercontent.com/81592096/208856037-f805b86a-5cb0-4be2-8299-e447f34c91d5.png)
   
-S'il n'a pas de compte utilisateur, il peut cliquer sur le bouton "Signin" afin d'arriver sur la page sur laquelle il peut créer son compte.
+S'il n'a pas de compte utilisateur, il peut cliquer sur le bouton "Sign in" afin d'arriver sur la page sur laquelle il peut créer son compte.
 
 ![image](https://user-images.githubusercontent.com/81592096/208856107-892fb6e0-5984-469c-8bca-bed45a414bfd.png)
 
