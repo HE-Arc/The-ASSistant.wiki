@@ -86,7 +86,9 @@ Un fois connecté, il est possible de cliquer sur le bouton Nouveau Pokémon afi
 ![image](https://user-images.githubusercontent.com/81592096/208860203-c378a11d-8b3e-4634-86ac-07d71987eccf.png)
 
 Une image lui sera automatiquement attribué selon son numéro dans le Pokédex (de 1 à 151).
-Un Pokémon ne peut pas avoir deux types pareils. Un message d'erreur sera affiché si c'est le cas 
+Un Pokémon ne peut pas avoir deux types pareils.
+
+ 
 
 ## Éditer un Pokémon 
  
@@ -97,5 +99,29 @@ Un fois connecté, il est possible de cliquer sur le bouton Éditer d'un Pokémo
 # Supprimer un Pokémon  
 
 Un fois connecté, il est possible de cliquer sur le bouton Supprimer afin de supprimer un Pokémon.
+
+## En attaque  
+
+La page En attaque permet de choisir un type et de voir quel efficacité il a contre les autres types (le nombre de dégâts qu'il leur infligera). 
+ 
+![image](https://user-images.githubusercontent.com/81592096/208862367-d3c4d89a-e355-462c-9d6c-65c8a735dd43.png)  
+
+Il est possible de mettre deux types également.
+
+![image](https://user-images.githubusercontent.com/81592096/208862682-14cacd3c-78f1-4058-b79f-42f3faef1bb7.png)  
+
+Le meilleur des types en attaque est pris dans chaque cas.
+
+## En défense  
+
+La page En défense permet de choisir un type et de voir quel efficacité les autres types auront contre lui (le nombre de dégâts qu'il subira). 
+
+![image](https://user-images.githubusercontent.com/81592096/208862951-6c9a8656-090f-4f7a-9899-5c31f9ac62ad.png)
+  
+Il est possible de mettre deux types également.  
+
+![image](https://user-images.githubusercontent.com/81592096/208863051-0af77dc6-2a8d-427e-b19e-f45f7641c24c.png)
+
+Une addition des deux résultats des types en défense est prisent dans chaque cas.
 
 
