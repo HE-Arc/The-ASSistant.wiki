@@ -40,7 +40,15 @@ L'utilisateur non connecté à la possibilité de visualiser les Pokémon, de vo
 
 L'utilisateur, une fois authentifié, peut faire tout ce qu'un non connecté peut faire. Il peut en plus créer, éditer et supprimer des Pokémon.
 
-# Pokédex
+## La page d'accueil
+
+La page d'accueil permet de voir les objectifs généraux du projet.
+
+## La page about  
+
+La page about permet de voir les crédits. 
+
+## Pokédex
 
 La page Pokédex permet de visualiser les Pokémon de la base de données avec ses caractéristiques (PV, attaque, types, etc.).  
 
@@ -65,5 +73,29 @@ Il est également possible de rechercher un Pokémon par son nom dans la barre d
 
 Le bouton clear permet de réinitialisé la recherche et d'afficher tous les Pokémon à nouveau.
 
+## Les thèmes
+
+Il est possible de changer les couleurs de la page, pour s'adapter à la luminosité et ainsi que l'utilisation soit plus agréable, avec la barre de sélection des thèmes.
+
+![image](https://user-images.githubusercontent.com/81592096/208859648-2c317b45-30cc-4185-b362-0e68e80ac539.png)
+
+## Créer un Pokémon 
+
+Un fois connecté, il est possible de cliquer sur le bouton Nouveau Pokémon afin d'ouvrir un formulaire permettant d'en créer un nouveau.
+
+![image](https://user-images.githubusercontent.com/81592096/208860203-c378a11d-8b3e-4634-86ac-07d71987eccf.png)
+
+Une image lui sera automatiquement attribué selon son numéro dans le Pokédex (de 1 à 151).
+Un Pokémon ne peut pas avoir deux types pareils. Un message d'erreur sera affiché si c'est le cas 
+
+## Éditer un Pokémon 
+ 
+Un fois connecté, il est possible de cliquer sur le bouton Éditer d'un Pokémon pour modifier les valeurs désirées.
+
+![image](https://user-images.githubusercontent.com/81592096/208860505-d490ae21-318a-4cc9-a10d-044607ba4038.png)
+
+# Supprimer un Pokémon  
+
+Un fois connecté, il est possible de cliquer sur le bouton Supprimer afin de supprimer un Pokémon.
 
 
