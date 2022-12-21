@@ -97,7 +97,7 @@ Une fois connecté, il est possible de cliquer sur le bouton "Éditer" d'un Pok�
 
 ![image](https://user-images.githubusercontent.com/81592096/208860505-d490ae21-318a-4cc9-a10d-044607ba4038.png)
 
-# Supprimer un Pokémon  
+## Supprimer un Pokémon  
 
 Une fois connecté, il est possible de cliquer sur le bouton "Supprimer" afin de supprimer un Pokémon.
 
