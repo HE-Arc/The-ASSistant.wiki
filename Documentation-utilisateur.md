@@ -16,7 +16,6 @@ Afin de créer un compte, il lui faut indiquer un nom d'utilisateur et un mot de
 
 ![image](https://user-images.githubusercontent.com/81592096/208856221-710c3556-3d22-41e9-bf73-5cbcd3e39585.png)
 
-
 Des messages d'erreurs et de succès permettent de se donner une idée de la création du compte.  
 
 ![image](https://user-images.githubusercontent.com/81592096/208856426-1959b4fa-1609-4ddf-b45c-aa5778b56bc5.png)  
@@ -31,6 +30,10 @@ L'utilisateur peut, sur la page de login, s'identifier s'il a déjà un compte. 
 Des messages d'erreurs permettent de voir si on n'a pas réussi à se connecter.
 
 ![image](https://user-images.githubusercontent.com/81592096/208857874-7795bdf9-2e4c-4d66-8400-70d162ff16a8.png)
+
+Une fois connecté, il est possible ensuite de se déconnecté en cliquant sur Log out.
+
+![image](https://user-images.githubusercontent.com/81592096/208864132-a04c7612-171e-4907-a7df-7e32d3aeb8a2.png)
 
 ## Non connecté
 
