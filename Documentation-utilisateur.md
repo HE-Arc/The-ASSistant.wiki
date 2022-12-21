@@ -110,7 +110,9 @@ Il est possible de mettre deux types également.
 
 ![image](https://user-images.githubusercontent.com/81592096/208862682-14cacd3c-78f1-4058-b79f-42f3faef1bb7.png)  
 
-Le meilleur des types en attaque est pris dans chaque cas.
+Le meilleur des types en attaque est pris dans chaque cas.  
+
+On peut accéder à la page En attaque depuis le Pokédex, afin de préremplir les types en fonction du Pokémon choisi.
 
 ## En défense  
 
@@ -122,6 +124,6 @@ Il est possible de mettre deux types également.
 
 ![image](https://user-images.githubusercontent.com/81592096/208863051-0af77dc6-2a8d-427e-b19e-f45f7641c24c.png)
 
-Une addition des deux résultats des types en défense est prisent dans chaque cas.
+Une addition des deux résultats des types en défense est prisent dans chaque cas.  
 
-
+On peut accéder à la page En défense depuis le Pokédex, afin de préremplir les types en fonction du Pokémon choisi.
